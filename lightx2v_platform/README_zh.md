@@ -8,7 +8,7 @@
 
 - 寒武纪MLU590
 - 沐曦C500
-- 海光DCU
+- 海光HCU
 - 华为Ascend 910B
 - AMD ROCm
 - 摩尔线程 MUSA

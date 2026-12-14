@@ -114,7 +114,7 @@ We thank the following community developers for their contributions to LightX2V:
 
 - **December 22, 2025:** 🚀 Added **Wan2.1 NVFP4 quantization-aware 4-step distilled models**; weights are available on HuggingFace: [Wan-NVFP4](https://huggingface.co/lightx2v/Wan-NVFP4).
 
-- **December 15, 2025:** 🚀 Supported deployment on Hygon DCU.
+- **December 15, 2025:** 🚀 Supported deployment on Hygon HCU.
 
 - **December 4, 2025:** 🚀 Supported GGUF format model inference & deployment on Cambricon MLU590/MetaX C500.
 

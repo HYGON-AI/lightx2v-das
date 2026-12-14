@@ -8,9 +8,9 @@ if PLATFORM == "cambricon_mlu":
     from .mm.cambricon_mlu import *
     from .norm.cambricon_mlu import *
     from .rope.cambricon_mlu import *
-elif PLATFORM == "hygon_dcu":
-    from .attn.hygon_dcu import *
-    from .mm.hygon_dcu import *
+elif PLATFORM == "hygon_hcu":
+    from .attn.hygon_hcu import *
+    from .mm.hygon_hcu import *
 elif PLATFORM == "amd_rocm":
     # Register MM before attention so the fp8/int8 GEMM keys are present before
     # any framework registry snapshot the attention import may trigger.

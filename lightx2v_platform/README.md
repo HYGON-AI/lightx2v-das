@@ -7,7 +7,7 @@
 Currently supported backends include:
 - Cambricon MLU590
 - MetaX C500
-- Hygon DCU
+- Hygon HCU
 - Ascend 910B
 - AMD ROCm
 - MThreads MUSA

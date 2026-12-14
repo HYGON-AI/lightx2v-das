@@ -6,7 +6,7 @@
 lightx2v_path=
 model_path=
 
-export PLATFORM=hygon_dcu
+export PLATFORM=hygon_hcu
 export HIP_VISIBLE_DEVICES=0
 
 # set environment variables
@@ -16,7 +16,7 @@ python -m lightx2v.infer \
     --model_cls qwen_image \
     --task i2i \
     --model_path $model_path \
-    --config_json ${lightx2v_path}/configs/platforms/hygon_dcu/qwen_image_i2i_2511.json \
+    --config_json ${lightx2v_path}/configs/platforms/hygon_hcu/qwen_image_i2i_2511.json \
     --prompt "Make the girl from Image 1 wear the black dress from Image 2 and sit in the pose from Image 3." \
     --negative_prompt " " \
     --image_path "1.png" "2.png" "3.png" \

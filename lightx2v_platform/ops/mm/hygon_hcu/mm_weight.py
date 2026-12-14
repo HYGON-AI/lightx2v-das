@@ -14,15 +14,15 @@ except ImportError:
     IntegerQuantizer = None
 
 
-@PLATFORM_MM_WEIGHT_REGISTER("int8-vllm-hygon-dcu")
-class MMWeightWint8channelAint8channeldynamicVllmHygonDcu(MMWeightQuantTemplate):
+@PLATFORM_MM_WEIGHT_REGISTER("int8-vllm-hygon-hcu")
+class MMWeightWint8channelAint8channeldynamicVllmHygonHcu(MMWeightQuantTemplate):
     """
     Name: W-int8-channel-sym-A-int8-channel-sym-dynamic-Vllm
 
     Quant MM:
         Weight: int8 perchannel sym
         Act: int8 perchannel dynamic sym
-        Kernel: vllm (blaslt for ROCm/DCU)
+        Kernel: vllm (blaslt for ROCm/HCU)
     """
 
     def __init__(
@@ -69,7 +69,7 @@ class MMWeightWint8channelAint8channeldynamicVllmHygonDcu(MMWeightQuantTemplate)
 
         input_tensor_quant, input_tensor_scale = self.act_quant_func(input_tensor)
 
-        # Use ops.blaslt_scaled_mm from vllm for ROCm/DCU instead of torch.ops._C.cutlass_scaled_mm
+        # Use ops.blaslt_scaled_mm from vllm for ROCm/HCU instead of torch.ops._C.cutlass_scaled_mm
         if ops is not None and hasattr(ops, "blaslt_scaled_mm"):
             # Ensure out_dtype is bfloat16 or float16 as required by blaslt_scaled_mm
             out_dtype = dtype if dtype in (torch.bfloat16, torch.float16) else torch.bfloat16

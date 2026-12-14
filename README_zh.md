@@ -114,7 +114,7 @@ pre-commit run --all-files
 
 - **2025年12月22日：** 🚀 新增 **Wan2.1 NVFP4 量化感知 4 步蒸馏模型** 支持；模型与权重已发布在 HuggingFace： [Wan-NVFP4](https://huggingface.co/lightx2v/Wan-NVFP4)。
 
-- **2025年12月15日：** 🚀 支持海光 DCU 硬件上的部署。
+- **2025年12月15日：** 🚀 支持海光 HCU 硬件上的部署。
 
 - **2025年12月4日：** 🚀 支持 GGUF 格式模型推理，以及在寒武纪 MLU590、MetaX C500 硬件上的部署。
 

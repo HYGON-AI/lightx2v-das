@@ -1,8 +1,8 @@
 {
     "infer_steps": 50,
     "text_len": 512,
-    "self_attn_1_type": "flash_attn_hygon_dcu",
-    "cross_attn_1_type": "flash_attn_hygon_dcu",
+    "self_attn_1_type": "flash_attn_hygon_hcu",
+    "cross_attn_1_type": "flash_attn_hygon_hcu",
     "sample_guide_scale": 6,
     "sample_shift": 8,
     "enable_cfg": true,

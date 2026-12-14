@@ -25,10 +25,10 @@ except ImportError:
     FLASH_ATTN_AVAILABLE = False
 
 
-@PLATFORM_ATTN_WEIGHT_REGISTER("flash_attn_hygon_dcu")
-class FlashAttnHygonDcu(AttnWeightTemplate):
+@PLATFORM_ATTN_WEIGHT_REGISTER("flash_attn_hygon_hcu")
+class FlashAttnHygonHcu(AttnWeightTemplate):
     """
-    Hygon DCU Flash Attention implementation.
+    Hygon HCU Flash Attention implementation.
 
     Uses AMD ROCm version of Flash Attention 2.6.1 when available.
     Falls back to PyTorch SDPA (Scaled Dot Product Attention) if Flash Attention is not installed.
@@ -40,7 +40,7 @@ class FlashAttnHygonDcu(AttnWeightTemplate):
     Reference: https://developer.sourcefind.cn/codes/modelzoo/wan2.1_pytorch/-/blob/master/wan/modules/attention.py
     """
 
-    def __init__(self, weight_name="flash_attn_hygon_dcu"):
+    def __init__(self, weight_name="flash_attn_hygon_hcu"):
         super().__init__(weight_name)
         self.use_flash_attn = FLASH_ATTN_AVAILABLE
 

@@ -141,7 +141,7 @@ class BaseTransformerModel(ABC):
             "fp8-vllm",
             "int8-vllm",
             "int8-metal",
-            "int8-vllm-hygon-dcu",
+            "int8-vllm-hygon-hcu",
             "fp8-q8f",
             "int8-q8f",
             "int8-convrot",

@@ -38,8 +38,8 @@ export CUDA_VISIBLE_DEVICES=0
 # export PLATFORM=cambricon_mlu
 # export MLU_VISIBLE_DEVICES=0
 
-# Hygon DCU
-# export PLATFORM=hygon_dcu
+# Hygon HCU
+# export PLATFORM=hygon_hcu
 # export HIP_VISIBLE_DEVICES=0
 
 # Enflame GCU
