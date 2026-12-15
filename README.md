@@ -1,8 +1,8 @@
-# LightX2V DAS
+# lightx2v-das
 
 ## Introduction
 
-LightX2V DAS is an inference framework for image, video, and multimodal models, with platform integration and inference configurations for Hygon HCU devices.
+lightx2v-das is an inference framework for image, video, and multimodal models, with platform integration and inference configurations for Hygon HCU devices.
 
 ## Requirements
 
